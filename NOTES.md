@@ -2,6 +2,18 @@
 
 > Retoma rápida entre Macs. Detalle de arquitectura en `CLAUDE.md` / `INIT.md`.
 
+## ▶ 2026-11-27 — analítica: quién ve el portfolio (sin cambios en la web)
+
+- Revisadas las visitas de Umami desde el 2 nov: la mayoría son bots (centros de datos, tandas idénticas en el mismo
+  segundo, un monitor que entra a la home de madrugada). Pocas visitas reales; dos llegaron desde ChatGPT
+  (`utm_source=chatgpt.com`). Detalle de quién es quién: solo en el registro local de la tarea (no en git).
+- `/no-contar` marcado en: Chrome de los dos Macs, Chrome del iPhone y el navegador integrado de la app de Claude
+  en el MacBook. **Falta:** Safari (lo hace Alberto) y el navegador integrado de la app en el Mac mini.
+- **Seguimiento activo:** tarea programada `visitas-portfolio` (L-V 14:00 y 19:00), **solo en este Mac**
+  (`~/.claude/scheduled-tasks/visitas-portfolio/`, no viaja por git). Lee Umami vía Chrome, registra en `registro.md`
+  de esa carpeta y notifica si aparece una visita real de las empresas que Alberto está siguiendo.
+- Para rastrear una empresa concreta en el futuro: enlace con código opaco (`?r=k7`), nunca `utm_source=<empresa>`.
+
 ## ▶ CIERRE 2026-11-12 — logo y favicon nuevos en producción
 
 **Hecho y subido a anico.design (comprobado en producción):**
