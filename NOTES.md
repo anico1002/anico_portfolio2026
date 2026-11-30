@@ -15,6 +15,8 @@
 - **Dónde se miran las visitas (2026-11-30):** el chat «Visitas al portfolio», suscrito a la tarea, recibe el aviso de
   cada revisión (la página aparte se descartó). Las del 30 nov fallaron porque cogió otro Chrome conectado, sin Umami
   abierto; ahora elige siempre el de este Mac (`onThisComputer`). Pendiente de confirmar con una ejecución real.
+- **Pasa a la nube, como el radar (2026-11-30, en curso):** tarea «Visitas al portfolio» de Cowork creada (13:41 y 18:41 L-V, push y
+  email). Falta ligarla al Mac mini en la app de escritorio («Require this computer»), probarla y pausar la local.
 - Para rastrear una empresa concreta en el futuro: enlace con código opaco (`?r=k7`), nunca `utm_source=<empresa>`.
 
 ## ▶ CIERRE 2026-11-12 — logo y favicon nuevos en producción
