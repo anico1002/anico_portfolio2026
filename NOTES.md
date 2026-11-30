@@ -12,6 +12,9 @@
 - **Seguimiento activo:** tarea programada `visitas-portfolio` (L-V 14:00 y 19:00), **solo en este Mac**
   (`~/.claude/scheduled-tasks/visitas-portfolio/`, no viaja por git). Lee Umami vía Chrome, registra en `registro.md`
   de esa carpeta y notifica si aparece una visita real de las empresas que Alberto está siguiendo.
+- **Dónde se miran las visitas (2026-11-30):** el chat «Visitas al portfolio», suscrito a la tarea, recibe el aviso de
+  cada revisión (la página aparte se descartó). Las del 30 nov fallaron porque cogió otro Chrome conectado, sin Umami
+  abierto; ahora elige siempre el de este Mac (`onThisComputer`). Pendiente de confirmar con una ejecución real.
 - Para rastrear una empresa concreta en el futuro: enlace con código opaco (`?r=k7`), nunca `utm_source=<empresa>`.
 
 ## ▶ CIERRE 2026-11-12 — logo y favicon nuevos en producción
