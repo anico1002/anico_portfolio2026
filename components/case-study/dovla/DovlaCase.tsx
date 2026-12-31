@@ -18,7 +18,7 @@ import { CardWallet, ColorTokens, DovelaIntro, DovelaMosaic, KitSheet, LightDark
    kit como capítulo central (como en Interactius) y las dovelas que giran como hilo visual. Vídeos y capturas de la
    app real: scripts/case-media/dovla.sh (recorridos), dovla-kit.py (piezas del kit) y las recetas
    scripts/mockups/recetas/dovla-*.json. Todo en public/maqueta/dovla/{media,screens}, fuera de git.
-   Pendiente de Alberto: si hay NDA y si se puede nombrar; la identidad (color y tipografía) viene de una agencia. */
+   Permiso para publicarlo y nombrarlo: concedido (Alberto, 2026-12-31). La identidad (color y tipografía) viene de una agencia. */
 
 const wrap = "px-4 md:px-6";
 const grid = "grid grid-cols-12 gap-x-4 md:gap-x-6";

@@ -146,7 +146,9 @@ no pasaba accesibilidad; y que la Home dejara de ser un extracto: *«un extracto
    el nombre).
 5. **Texto grande** — un control en vivo que demuestra que un importe nunca se parte.
 
-**Dudas:** ¿hay NDA, se puede nombrar? ¿La identidad es de la agencia (atribuirla) y el UI/UX tuyo? Todo es
+**Permiso para publicarlo y nombrarlo:** concedido (Alberto, 2026-12-31).
+
+**Dudas:** ¿La identidad es de la agencia (atribuirla) y el UI/UX tuyo? Todo es
 provisional (paleta, logo, tipografía): ¿cambió algo desde septiembre? ¿Grabaste ya el vídeo del móvil?
 
 ---

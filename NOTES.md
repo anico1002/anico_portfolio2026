@@ -192,7 +192,8 @@ quería nada) y subido `deploy/apache-out` (build con `SITE_URL=https://anico.es
 script Python `ftplib` (wipe/upload; no hay lftp — recrearlo si hace falta). Sin `npm run qa`. Se ve en
 http://anico.es.mialias.net/ (raíz → `/new/`, `.htaccess` activo, noindex OK).
 
-**NO publicar todavía:** Alberto tiene que pedir permiso a **Gloop y Dovla**. Cuando lo tenga, en esta sesión:
+**Gloop y Dovla: permiso concedido** (confirmado por Alberto, 2026-12-31; los dos casos ya están publicados). No volver a preguntarlo.
+Pasos previstos aquel día para la salida a producción:
 1. **Quitar `/new`** de las URLs y hacer **todas las redirecciones** (las de `/new/...` y las viejas `/proyecto/...`).
 2. **Dominios:** el principal sigue siendo **anico.design** (Spaceship, hoy → Vercel) y **anico.es** (Piensa) lleva a
    la misma web; los dos al servidor 134.0.9.249. Propuesta: anico.es con 301 → anico.design (decidir ese día).
@@ -383,7 +384,7 @@ en vídeo. **Aún no está en el pase de Product** (`sections.ts`): esperar a qu
 
 **Standby para revisar con Alberto:** copy (titulares alternativos), la foto del coche enseña el logo de
 Rolls-Royce, más fotos si hacen falta, la nota interna visible en Pagos de la app y el ⌄ de Tarjetas que reabre el
-extracto si no está arriba (los dos en `dovla-app`, sin tocar), NDA/nombre.
+extracto si no está arriba (los dos en `dovla-app`, sin tocar).
 
 ## (anterior) 2026-10-17 tarde, MacBook — repaso de copy de Games
 
@@ -704,7 +705,7 @@ superado mis expectativas»; ahora toca **pulir**, partiendo de esta base.
 **Próxima sesión:**
 1. Feedback de Alberto tras revisarlo con calma (todo: casos, Games, Sobre mí, contacto, pie, favicon).
 2. Resolver las dudas de cada caso (lista en `docs/plan-contenidos-casos.md`: feria y autoría en Gloop, crédito en
-   Interactius, NDA y agencia en Dovla, el «7» de 7news, año y cifras de El Reto, nombre de SwifT).
+   Interactius, agencia en Dovla, el «7» de 7news, año y cifras de El Reto, nombre de SwifT).
 3. Después: decidir con Alberto qué cuenta cada proyecto → revisión de copy (senior copywriter) → imágenes.
 4. Pendientes ya anotados: motivo de marca e intro (A3/A4), pie a pantalla completa (+ E4), cabeceras nuevas con
    franja superior contrastada, idea aparcada de tema por sección, audit técnico + optimización de imágenes al final.
